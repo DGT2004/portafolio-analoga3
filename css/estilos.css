@@ -273,6 +273,7 @@ code, .mono { font-family: var(--f-mono); font-size: .9em; }
   font-family: var(--f-titulo); font-weight: 800; font-size: 1.4rem;
   color: var(--vino-profundo); background: var(--arena); border: 3px solid var(--vino);
 }
+.avatar--foto { object-fit: cover; object-position: 50% 35%; padding: 0; display: block; }
 .miembro h3 { font-size: 1.05rem; margin-bottom: .25rem; }
 .miembro__rol { font-family: var(--f-titulo); font-weight: 700; font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; color: var(--vino); margin-bottom: .5rem; }
 [data-tema="oscuro"] .miembro__rol { color: var(--arena); }
